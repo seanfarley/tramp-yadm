@@ -115,7 +115,7 @@ directory) from being listed."
 (add-to-list 'tramp-methods
              `(,tramp-yadm-method
                (tramp-login-program "yadm")
-               (tramp-login-args (("enter")))
+               (tramp-login-args (("enter") ("/bin/sh")))
                (tramp-remote-shell "/bin/sh")
                (tramp-remote-shell-args ("-c"))))
 
